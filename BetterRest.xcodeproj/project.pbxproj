@@ -11,6 +11,7 @@
 		F4B4D68630BF7F5100EF8D27 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B4D68530BF7F5100EF8D27 /* ContentView.swift */; };
 		F4B4D68830BF7F5400EF8D27 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4B4D68730BF7F5400EF8D27 /* Assets.xcassets */; };
 		F4B4D68B30BF7F5400EF8D27 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4B4D68A30BF7F5400EF8D27 /* Preview Assets.xcassets */; };
+		F4B4D69230BF8BC800EF8D27 /* SleepCalculater.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = F4B4D69130BF8BC700EF8D27 /* SleepCalculater.mlmodel */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +20,7 @@
 		F4B4D68530BF7F5100EF8D27 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		F4B4D68730BF7F5400EF8D27 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F4B4D68A30BF7F5400EF8D27 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F4B4D69130BF8BC700EF8D27 /* SleepCalculater.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = SleepCalculater.mlmodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +55,7 @@
 			children = (
 				F4B4D68330BF7F5100EF8D27 /* BetterRestApp.swift */,
 				F4B4D68530BF7F5100EF8D27 /* ContentView.swift */,
+				F4B4D69130BF8BC700EF8D27 /* SleepCalculater.mlmodel */,
 				F4B4D68730BF7F5400EF8D27 /* Assets.xcassets */,
 				F4B4D68930BF7F5400EF8D27 /* Preview Content */,
 			);
@@ -138,6 +141,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				F4B4D68630BF7F5100EF8D27 /* ContentView.swift in Sources */,
+				F4B4D69230BF8BC800EF8D27 /* SleepCalculater.mlmodel in Sources */,
 				F4B4D68430BF7F5100EF8D27 /* BetterRestApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
